@@ -1,17 +1,51 @@
 # HyperNav
 
-## V4.1.1
+## Downloads
 
 Home and horizontal Recents gestures with your preferred launcher. Quickstep is included.
 
-| Root manager | HyperOS 3 | HyperOS 4 |
+| Root manager | HyperOS 3 · Android 16 or 17 | HyperOS 4 · Android 17 |
 | --- | --- | --- |
-| Magisk | [Magisk · HyperOS 3](https://github.com/N01-r0/HyperNav/releases/tag/v4.1.1-magisk-hyperos3) | [Magisk · HyperOS 4](https://github.com/N01-r0/HyperNav/releases/tag/v4.1.1-magisk-hyperos4) |
-| KernelSU | [KernelSU · HyperOS 3](https://github.com/N01-r0/HyperNav/releases/tag/v4.1.1-kernelsu-hyperos3) | [KernelSU · HyperOS 4](https://github.com/N01-r0/HyperNav/releases/tag/v4.1.1-kernelsu-hyperos4) |
+| Magisk | [v4.2.0](https://github.com/N01-r0/HyperNav/releases/tag/v4.2.0-magisk-hyperos3) | [v4.1.1](https://github.com/N01-r0/HyperNav/releases/tag/v4.1.1-magisk-hyperos4) |
+| KernelSU | [v4.2.0](https://github.com/N01-r0/HyperNav/releases/tag/v4.2.0-kernelsu-hyperos3) | [v4.1.1](https://github.com/N01-r0/HyperNav/releases/tag/v4.1.1-kernelsu-hyperos4) |
 
-Requires a listed Android 17 (arm64) build and Magisk or official KernelSU 3.3.1 with OverlayFS. Each release lists its supported firmware. KernelSU is a hardware pilot.
+Requires a listed arm64 firmware and Magisk or official KernelSU 3.3.1 with OverlayFS. Disable the old Hy03 LSPosed hook if active. Install the matching ZIP in **Modules** and reboot.
 
-Disable the old Hy03 LSPosed hook if active. Install the matching ZIP in **Modules** and reboot.
+<details>
+<summary>Supported HyperOS 3 versions</summary>
+
+| Android | Phone | Region | HyperOS 3 firmware |
+| --- | --- | --- | --- |
+| 16 | Xiaomi 17 | China | `OS3.0.319.0.WPCCNXM` |
+| 16 | Xiaomi 17 | EEA | `OS3.0.302.0.WPCEUXM` |
+| 16 | POCO X7 Pro | EEA | `OS3.0.303.0.WOJEUXM` |
+| 16 | POCO X7 Pro | Global | `OS3.0.303.0.WOJMIXM` |
+| 16 | Xiaomi 17 Ultra | China | `OS3.0.309.0.WPACNXM` |
+| 17 | Xiaomi 17 | EEA | `OS3.0.334.0.XPCEUXM`, `OS3.0.335.0.XPCEUXM` |
+| 17 | Xiaomi 17 | Global | `OS3.0.337.0.XPCMIXM` |
+
+</details>
+
+<details>
+<summary>Supported HyperOS 4 versions · Android 17</summary>
+
+| Phone | Region | Firmware |
+| --- | --- | --- |
+| Xiaomi 15 | China | `OS4.0.4.0.XOCCNXM` |
+| Xiaomi 17 | China | `OS4.0.4.0.XPCCNXM`, `OS4.0.5.0.XPCCNXM`, `OS4.0.6.0.XPCCNXM` |
+| Xiaomi 17 | EEA | `OS4.0.3.0.XPCEUXM` |
+| Xiaomi 17 | Global | `OS4.0.3.0.XPCMIXM` |
+| Xiaomi 17 Pro | China | `OS4.0.6.0.XPBCNXM` |
+| Xiaomi 17 Pro Max | China | `OS4.0.8.0.XBLCNXM` |
+| Xiaomi 17 Ultra | China | `OS4.0.4.0.XPACNXM`, `OS4.0.5.0.XPACNXM`, `OS4.0.6.0.XPACNXM`, `OS4.0.7.0.XPACNXM` |
+| Xiaomi 17 Ultra | EEA | `OS4.0.3.0.XPAEUXM` |
+| Xiaomi 17 Ultra | Global | `OS4.0.3.0.XPAMIXM` |
+| REDMI Turbo 4 | China | `OS4.0.4.0.XOJCNXM` |
+| REDMI Turbo 4 Pro | China | `OS4.0.4.0.XOLCNXM` |
+
+</details>
+
+Android 16 is open for physical-device testing.
 
 [Report an issue](https://github.com/N01-r0/HyperNav/issues)
 

@@ -1,3 +1,9 @@
+# V4.0
+
+- Keep your third-party launcher as Home. Flick home, hold for horizontal Recents, or reverse the swipe to return to your app.
+- Adjust the gesture indicator, wallpaper blur and blurred app previews in **Hy03 Navigation**.
+- Requires **HyperOS 4** and **Magisk**. Disable any older Hy03 gesture hook, install the [HyperOS 4 Latest ZIP](https://github.com/N01-r0/Hy03-Nav-3P/releases/tag/v4.0) in Magisk, then reboot.
+- Magisk loads a signed AOSP Quickstep provider for Recents and checks your ROM before activating it.
 
 # Scoped for V3.2:
 

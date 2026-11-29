@@ -1,12 +1,19 @@
 # HyperNav
 
-## V4.0.1
+## V4.1.1
 
-**HYO4 Quickstep** brings full-screen gestures and Android’s horizontal Recents view to supported HyperOS 4 phones while keeping your preferred launcher as Home.
+Home and horizontal Recents gestures with your preferred launcher. Quickstep is included.
 
-- Flick up to go Home, hold to open Recents, or reverse the swipe to return to the app.
-- In **HYO4 Navigation**, choose **Default launcher** to select and confirm your Home app. You can also adjust the gesture indicator, wallpaper blur and blurred app previews.
-- If the older Hy03 LSPosed gesture hook is active, disable it in LSPosed. Install the ZIP in Magisk and reboot. You can install it directly over Quickstep v4.0. If Quickstep was disabled in Magisk, turn it on to use gestures. [Latest HyperOS 4 release and supported builds](https://github.com/N01-r0/HyperNav/releases/latest)
+| Root manager | HyperOS 3 | HyperOS 4 |
+| --- | --- | --- |
+| Magisk | [Magisk · HyperOS 3](https://github.com/N01-r0/HyperNav/releases/tag/v4.1.1-magisk-hyperos3) | [Magisk · HyperOS 4](https://github.com/N01-r0/HyperNav/releases/tag/v4.1.1-magisk-hyperos4) |
+| KernelSU | [KernelSU · HyperOS 3](https://github.com/N01-r0/HyperNav/releases/tag/v4.1.1-kernelsu-hyperos3) | [KernelSU · HyperOS 4](https://github.com/N01-r0/HyperNav/releases/tag/v4.1.1-kernelsu-hyperos4) |
+
+Requires a listed Android 17 (arm64) build and Magisk or official KernelSU 3.3.1 with OverlayFS. Each release lists its supported firmware. KernelSU is a hardware pilot.
+
+Disable the old Hy03 LSPosed hook if active. Install the matching ZIP in **Modules** and reboot.
+
+[Report an issue](https://github.com/N01-r0/HyperNav/issues)
 
 # Scoped for V3.2:
 

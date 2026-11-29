@@ -6,7 +6,7 @@
 
 - Flick up to go Home, hold to open Recents, or reverse the swipe to return to the app.
 - In **HYO4 Navigation**, choose **Default launcher** to select and confirm your Home app. You can also adjust the gesture indicator, wallpaper blur and blurred app previews.
-- Disable any older Hy03 gesture module, install the ZIP in Magisk, and reboot. The installer checks your firmware before activation. [Latest HyperOS 4 release and supported builds](https://github.com/N01-r0/HyperNav/releases/latest)
+- If the older Hy03 LSPosed gesture hook is active, disable it in LSPosed. Install the ZIP in Magisk and reboot. You can install it directly over Quickstep v4.0. If Quickstep was disabled in Magisk, turn it on to use gestures. [Latest HyperOS 4 release and supported builds](https://github.com/N01-r0/HyperNav/releases/latest)
 
 # Scoped for V3.2:
 
